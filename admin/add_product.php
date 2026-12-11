@@ -3,7 +3,7 @@ session_start();
 include "../db.php";
 include "admin_guard.php";
 
-$adminName = $_SESSION['admin_name'] ?? 'Admin';
+$adminName = $_SESgSION['admin_name'] ?? 'Admin';
 $errors = [];
 $values = [
     'name' => '',
