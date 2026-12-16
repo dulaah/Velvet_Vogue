@@ -5,7 +5,7 @@ include "admin_guard.php";
 
 $adminName = $_SESSION['admin_name'] ?? 'Admin';
 $errors = [];
-$values = [
+$values = [s
     'name' => '',
     'price' => '',
     'image' => '',
